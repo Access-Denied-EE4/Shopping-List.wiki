@@ -43,7 +43,7 @@ Our shopping list system will firstly allow you to log in and out of your accoun
 * User Story: As a user, I will receive an email to verify my account when I register to create an account successfully on the mobile application.
 * Size Points: 4 
 * UAT: Given that I am a user when I sign up for a new account on the application using my email address, then I will receive an email verification for the sign-up.
-*** (moved to backlog)**
+**(moved to backlog)**
  
 5.  Forgot Password (Mobile Application)
 * User Story: As a user, I will be able to create a new password if I forgot my password to gain access to my account on the mobile application. 
@@ -54,7 +54,7 @@ Our shopping list system will firstly allow you to log in and out of your accoun
 * User Story: As a user, I am able to add an item to a list in order to develop my digital shopping list on the web application. 
 * Size Points: 5
 * UAT: Given that I am a user when I see an item I need to purchase, then I can click “add to list”.
-*** (moved to backlog)**
+**(moved to backlog)**
 
 7. View Products 
 * User Story: As a user, I will be able to view the various products in the categories in order to see what is available to add to my list on the web application. 
