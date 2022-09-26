@@ -25,38 +25,38 @@ Our shopping list system will firstly allow you to log in and out of your accoun
 ### **User stories and User Acceptance Tests **
 
 1.  Log In (Mobile Application)
-User Story: As a user, I will be able to log into the mobile application using my email and password to be able to access my account and shopping cart.
-                                                                                                           Size Points: 4 
-UAT: Given that I am a user when I fill in my details such as my correct email and password, then I will be able to log into my account successfully. 
+* User Story: As a user, I will be able to log into the mobile application using my email and password to be able to access my account and shopping cart.
+* Size Points: 4 
+* UAT: Given that I am a user when I fill in my details such as my correct email and password, then I will be able to log into my account successfully. 
  
 2.  Log Out (Mobile Application)
-User Story: As a user, I can log out of the application to exit the mobile  application.
-                                                                                                           Size Points: 4 
-UAT: Given that I am a user when I click log out, then I will be able to exit my account from the application.
+* User Story: As a user, I can log out of the application to exit the mobile  application.
+* Size Points: 4 
+* UAT: Given that I am a user when I click log out, then I will be able to exit my account from the application.
  
 3.  Sign Up (Mobile Application)
-User Story: As a user, I will be able to sign up/register myself using my email and password to be able to create my own account for this mobile application.                                                                                                            	
-                                                                                                           Size Points: 4 
-UAT: Given that I am a new user of the application when I enter my relevant personal details, then I will have my own account for the application.
+* User Story: As a user, I will be able to sign up/register myself using my email and password to be able to create my own account for this mobile application.                                                                                                            	
+* Size Points: 4 
+* UAT: Given that I am a new user of the application when I enter my relevant personal details, then I will have my own account for the application.
  
 4.  Email Verification (Mobile Application)
-User Story: As a user, I will receive an email to verify my account when I register to create an account successfully on the mobile application.
-                                                                                                           Size Points: 4 
-UAT: Given that I am a user when I sign up for a new account on the application using my email address, then I will receive an email verification for the sign-up.
-(moved to backlog)
+* User Story: As a user, I will receive an email to verify my account when I register to create an account successfully on the mobile application.
+* Size Points: 4 
+* UAT: Given that I am a user when I sign up for a new account on the application using my email address, then I will receive an email verification for the sign-up.
+*** (moved to backlog)**
  
 5.  Forgot Password (Mobile Application)
-User Story: As a user, I will be able to create a new password if I forgot my password to gain access to my account on the mobile application. 
-                                                                                                           Size Points:4 
-UAT: Given that I am a user when I forget my password, then I can click forgot password and create a new one to gain access to my account.
+* User Story: As a user, I will be able to create a new password if I forgot my password to gain access to my account on the mobile application. 
+* Size Points:4 
+* UAT: Given that I am a user when I forget my password, then I can click forgot password and create a new one to gain access to my account.
 
 6. Add a new item to the list 
-User Story: As a user, I am able to add an item to a list in order to develop my digital shopping list on the web application. 
-                                                                                                           Size Points: 5
-UAT: Given that I am a user when I see an item I need to purchase, then I can click “add to list”.
-(moved to backlog)
+* User Story: As a user, I am able to add an item to a list in order to develop my digital shopping list on the web application. 
+* Size Points: 5
+* UAT: Given that I am a user when I see an item I need to purchase, then I can click “add to list”.
+*** (moved to backlog)**
 
 7. View Products 
-User Story: As a user, I will be able to view the various products in the categories in order to see what is available to add to my list on the web application. 
-                                                                                                           Size Points: 5
-UAT: Given that I am a user when I see an item I need to purchase, then I can click “add to list”.
+* User Story: As a user, I will be able to view the various products in the categories in order to see what is available to add to my list on the web application. 
+* Size Points: 5
+* UAT: Given that I am a user when I see an item I need to purchase, then I can click “add to list”.
