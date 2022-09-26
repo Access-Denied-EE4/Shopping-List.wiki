@@ -1,6 +1,6 @@
 Our system follows the Client Server Architecture Style.
 
-#Logical View
+# Logical View
 The state diagram give a dynamic view of objects and how the app moves between different states.
 Below is a state diagram show casing our full app.
 ![full state diagram](https://user-images.githubusercontent.com/101118594/192377254-ecbdab5e-4173-4e4a-a161-3da22d457cf2.jpg)
