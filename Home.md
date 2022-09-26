@@ -7,3 +7,5 @@ Team member roles:
 Scrum Master: Adam Gordon
 
 Development team: Jaden Harris, Lerusha Munien, Wasim Rahiman and Yasira Dedat.
+
+Visit our Taiga page https://tree.taiga.io/project/lerusha-access-denied-ee4/timeline
