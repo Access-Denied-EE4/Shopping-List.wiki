@@ -60,3 +60,8 @@ Our shopping list system will firstly allow you to log in and out of your accoun
 * User Story: As a user, I will be able to view the various products in the categories in order to see what is available to add to my list on the web application. 
 * Size Points: 5
 * UAT: Given that I am a user when I see an item I need to purchase, then I can click “add to list”.
+
+8. Navigation Bar
+* User Story: As a user, I will be able to use a navigation bar in order to switch pages on the app.
+* Size Points: 5
+* UAT: Given that I am a user when I click an icon on the navigation bar, then I can switch to a different page.
