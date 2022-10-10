@@ -9,8 +9,7 @@ Below is a few state diagrams show casing the different states of our app.
 
 # Process View
 The activity diagram shows the different states the application and client is in when it performs certain actions.
-
-![activity diagram drawio](https://user-images.githubusercontent.com/101118594/188733042-d2f499bf-3e00-4a42-9cbb-5b54b5975cec.png)
+![activity diagram drawio](https://user-images.githubusercontent.com/101118594/194883459-732b706c-c093-484d-934c-50cae722efc3.png)
 
 # Physical View
 The deployment diagram clearly illustrates the current overview of the system and the different environments that are used, specifically for the client side and the application/server side.
