@@ -24,44 +24,32 @@ Our shopping list system will firstly allow you to log in and out of your accoun
 
 ### **User stories and User Acceptance Tests **
 
-1.  Log In (Mobile Application)
-* User Story: As a user, I will be able to log into the mobile application using my email and password to be able to access my account and shopping cart.
-* Size Points: 4 
-* UAT: Given that I am a user when I fill in my details such as my correct email and password, then I will be able to log into my account successfully. 
- 
-2.  Log Out (Mobile Application)
-* User Story: As a user, I can log out of the application to exit the mobile  application.
-* Size Points: 4 
-* UAT: Given that I am a user when I click log out, then I will be able to exit my account from the application.
- 
-3.  Sign Up (Mobile Application)
-* User Story: As a user, I will be able to sign up/register myself using my email and password to be able to create my own account for this mobile application.                                                                                                            	
-* Size Points: 4 
-* UAT: Given that I am a new user of the application when I enter my relevant personal details, then I will have my own account for the application.
- 
-4.  Email Verification (Mobile Application)
+1. Add a new item to the list (Web App) 
+User Story: As a user, I am able to add an item to a list in order to develop my digital shopping list on the web application. 
+Size Points: 4
+UAT: Given that I am a user when I see an item I need to purchase, then I can click it and “add to list”.
+
+2. Remove an item from the list (Web App)
+User Story: As a user, I am able to remove an item from a list in order to develop my digital shopping list on the web application. 
+Size Points: 4
+UAT: Given that I am a user when I do not need an item anymore, then I can remove it from my list/cart.
+
+3. View Categories Page (Mobile App) 
+* User Story: As a user, after signing in I will be welcomed into the mobile application, to a categories page in order to easily find the items I need.
+* Size Points: 4
+* UAT: Given that I am a user when I sign in, I will be welcomed with a categories page, then I can easily find the items I need.
+
+4. View Products (Mobile App)
+User Story: As a user, I will be able to view the various products in the categories in order to see what is available to add to my list on the mobile application.
+Size Points: 4 
+UAT: Given that I am a user when I see an item I want to purchase, then I can click “add to list”.
+  
+5. Email Verification (Mobile Application)
 * User Story: As a user, I will receive an email to verify my account when I register to create an account successfully on the mobile application.
 * Size Points: 4 
 * UAT: Given that I am a user when I sign up for a new account on the application using my email address, then I will receive an email verification for the sign-up.
-**(moved to backlog)**
- 
-5.  Forgot Password (Mobile Application)
-* User Story: As a user, I will be able to create a new password if I forgot my password to gain access to my account on the mobile application. 
-* Size Points:4 
-* UAT: Given that I am a user when I forget my password, then I can click forgot password and create a new one to gain access to my account.
 
-6. Add a new item to the list 
-* User Story: As a user, I am able to add an item to a list in order to develop my digital shopping list on the web application. 
-* Size Points: 5
-* UAT: Given that I am a user when I see an item I need to purchase, then I can click “add to list”.
-**(moved to backlog)**
-
-7. View Products 
-* User Story: As a user, I will be able to view the various products in the categories in order to see what is available to add to my list on the web application. 
-* Size Points: 5
-* UAT: Given that I am a user when I see an item I need to purchase, then I can click “add to list”.
-
-8. Navigation Bar
+6. Navigation Bar
 * User Story: As a user, I will be able to use a navigation bar in order to switch pages on the app.
 * Size Points: 5
 * UAT: Given that I am a user when I click an icon on the navigation bar, then I can switch to a different page.
