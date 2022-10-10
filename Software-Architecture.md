@@ -25,7 +25,7 @@ Mobile_App:
 # Development View
 The component diagrams shows the different components and how they flow and work together in the system.
 
-![comp](https://user-images.githubusercontent.com/103134377/194947503-08ea7cf2-8cb8-41d8-9387-20a9bc565385.png)
+![comp](https://user-images.githubusercontent.com/103134377/194947752-126f7d65-776c-4d7c-ba1b-46b5b4abd707.png)
 
 
 # Scenario View
