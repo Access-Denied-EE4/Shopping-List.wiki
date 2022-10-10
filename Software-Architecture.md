@@ -13,6 +13,7 @@ The activity diagram shows the different states the application and client is in
 
 # Physical View
 The deployment diagram clearly illustrates the current overview of the system and the different environments that are used, specifically for the client side and the application/server side.
+
 Web_App:
 
 ![S2](https://user-images.githubusercontent.com/103134377/188736074-eb546e29-fcdb-4e4c-98b2-c23258c6eaf2.jpg)
@@ -24,10 +25,12 @@ Mobile_App:
 # Development View
 The component diagrams shows the different components and how they flow and work together in the system.
 
-![comp](https://user-images.githubusercontent.com/103134377/192370889-32b6964f-3a6f-4c96-9362-6496251eea16.jpg)
+![comp](https://user-images.githubusercontent.com/103134377/194947503-08ea7cf2-8cb8-41d8-9387-20a9bc565385.png)
+
 
 # Scenario View
 The use case diagram demonstrates which actions can be taken by the client and which are made by the application itself.
 
-![UC](https://user-images.githubusercontent.com/103134377/192370617-f40c6300-5d83-4177-93a9-c836ff7da7bf.png)
+![UC](https://user-images.githubusercontent.com/103134377/194947422-d9a83b2a-4cbe-46f8-aa10-0742f0dc18de.png)
+
 
