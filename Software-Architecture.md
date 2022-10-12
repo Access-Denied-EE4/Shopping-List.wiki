@@ -4,9 +4,11 @@ The mobile and web app both use the same database work with React therefore, the
 # Logical View
 The state diagram give a dynamic view of objects and how the app moves between different states.
 Below is a state diagram show casing our full app.
-![full state diagram](https://user-images.githubusercontent.com/101118594/192377254-ecbdab5e-4173-4e4a-a161-3da22d457cf2.jpg)
+![full state diagram](https://user-images.githubusercontent.com/101118594/195341648-5f20e260-b58f-4fce-96a8-f9dba9720ef6.jpg)
+
 Below is a few state diagrams show casing the different states of our app.
-![seperate states](https://user-images.githubusercontent.com/101118594/192377383-ce9a48b9-0789-4093-98d0-adccc4f9a30c.jpg)
+![seperate states](https://user-images.githubusercontent.com/101118594/195341685-030479df-ab6c-4399-8bf3-e0e3d3ab4e1f.jpg)
+
 
 # Process View
 The activity diagram shows the different states the application and client is in when it performs certain actions.
