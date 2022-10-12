@@ -1,5 +1,5 @@
 Our system follows the **Client Server Architecture Style**.
-The mobile and web app both use the same database work with React therefore, the diagrams will be the same for them.
+The mobile and web app both use the same database and work with React therefore the diagrams will be the same for them.
 
 # Logical View
 The state diagram give a dynamic view of objects and how the app moves between different states.
