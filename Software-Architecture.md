@@ -4,15 +4,15 @@ The mobile and web app both use the same database and work with React therefore 
 # Logical View
 The state diagram give a dynamic view of objects and how the app moves between different states.
 Below is a state diagram show casing our full app.
-![full state diagram](https://user-images.githubusercontent.com/101118594/195341648-5f20e260-b58f-4fce-96a8-f9dba9720ef6.jpg)
+![full state diagram drawio (1)](https://user-images.githubusercontent.com/101118594/197420096-5b40e8e4-cc69-4069-9ef0-ed65b4966501.png)
+
 
 Below is a few state diagrams show casing the different states of our app.
-![seperate states](https://user-images.githubusercontent.com/101118594/195341685-030479df-ab6c-4399-8bf3-e0e3d3ab4e1f.jpg)
-
+![state drawio (1)](https://user-images.githubusercontent.com/101118594/197420104-13813561-b2ce-4660-85b6-016708567d12.png)
 
 # Process View
 The activity diagram shows the different states the application and client is in when it performs certain actions.
-![activity diagram drawio](https://user-images.githubusercontent.com/101118594/194883459-732b706c-c093-484d-934c-50cae722efc3.png)
+![activity diagram drawio (2)](https://user-images.githubusercontent.com/101118594/197420110-77ab3d18-7241-45bc-b81d-66f4c5c586fd.png)
 
 # Physical View
 The deployment diagram clearly illustrates the current overview of the system and the different environments that are used, specifically for the client side and the application/server side.
