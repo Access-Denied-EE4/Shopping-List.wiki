@@ -24,32 +24,27 @@ Our shopping list system will firstly allow you to log in and out of your accoun
 
 ### **User stories and User Acceptance Tests **
 
-1. Add a new item to the list (Web App) 
-* User Story: As a user, I am able to add an item to a list in order to develop my digital shopping list on the web application. 
+1. Add a new item to the list (Mobile App) 
+* User Story: As a user, I am able to add an item to a list in order to develop my digital shopping list on the mobile application. 
 * Size Points: 4
 * UAT: Given that I am a user when I see an item I need to purchase, then I can click it and “add to list”.
 
-2. Remove an item from the list (Web App)
-* User Story: As a user, I am able to remove an item from a list in order to develop my digital shopping list on the web application. 
+2. Remove an item from the list (Mobile App)
+* User Story: As a user, I am able to remove an item from a list in order to develop my digital shopping list on the mobile application. 
 * Size Points: 4
 * UAT: Given that I am a user when I do not need an item anymore, then I can remove it from my list/cart.
 
-3. View Categories Page (Mobile App) 
-* User Story: As a user, after signing in I will be welcomed into the mobile application, to a categories page in order to easily find the items I need.
-* Size Points: 4
-* UAT: Given that I am a user when I sign in, I will be welcomed with a categories page, then I can easily find the items I need.
+3. Keeping track of frequently bought items (Web App)
+*User Story: As a user, the items which I buy frequently will be added automatically to the cart in order to make it easier for me.
+*Size Points: 4
+*User Acceptance Test: Given that I am a user, when I create a new list then the items I buy frequently will be automatically added.
 
-4. View Products (Mobile App)
-* User Story: As a user, I will be able to view the various products in the categories in order to see what is available to add to my list on the mobile application.
-* Size Points: 4 
-* UAT: Given that I am a user when I see an item I want to purchase, then I can click “add to list”.
+4. Add multiple of the same items 
+*User Story: As a user, I will be able to add more than 1 of the same item to the cart in order to develop my shopping list.
+*Size Points: 4
+*User Acceptance Test: Given that I am a user when I add more than 1 of the same item to the cart, then the quantity of that item will increase.
   
-5. Email Verification (Mobile Application)
-* User Story: As a user, I will receive an email to verify my account when I register to create an account successfully on the mobile application.
-* Size Points: 4 
-* UAT: Given that I am a user when I sign up for a new account on the application using my email address, then I will receive an email verification for the sign-up.
-
-6. Navigation Bar
-* User Story: As a user, I will be able to use a navigation bar in order to switch pages on the app.
-* Size Points: 5
-* UAT: Given that I am a user when I click an icon on the navigation bar, then I can switch to a different page.
+5. Tracking the total amount of selected items
+*User Story: As a user, I will be able to see the total amount so far for all the items I have selected and added to the cart so I am aware of my expenditure.
+*Size Points:4
+*User Acceptance Test: Given that I am a user, when I add items to the cart, then I can see the total amount of my items selected.
