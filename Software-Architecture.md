@@ -29,12 +29,11 @@ Mobile_App:
 # Development View
 The component diagrams shows the different components and how they flow and work together in the system.
 
-![comp](https://user-images.githubusercontent.com/103134377/194947752-126f7d65-776c-4d7c-ba1b-46b5b4abd707.png)
-
+![comp](https://user-images.githubusercontent.com/103134377/197424817-005d2f26-35ca-43a6-920c-bd3eecdd1a58.png)
 
 # Scenario View
 The use case diagram demonstrates which actions can be taken by the client and which are made by the application itself.
 
-![UC](https://user-images.githubusercontent.com/103134377/194947422-d9a83b2a-4cbe-46f8-aa10-0742f0dc18de.png)
+![UC](https://user-images.githubusercontent.com/103134377/197424876-d92e8baf-c143-4e1d-8500-e8a1541b37a2.png)
 
 
