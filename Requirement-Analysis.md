@@ -27,12 +27,12 @@ Our shopping list system will firstly allow you to log in and out of your accoun
 1. Add a new item to the list (Mobile App) 
 * User Story: As a user, I am able to add an item to a list in order to develop my digital shopping list on the mobile application. 
 * Size Points: 4
-* UAT: Given that I am a user when I see an item I need to purchase, then I can click it and “add to list”.
+* User Acceptance Test: Given that I am a user when I see an item I need to purchase, then I can click it and “add to list”.
 
 2. Remove an item from the list (Mobile App)
 * User Story: As a user, I am able to remove an item from a list in order to develop my digital shopping list on the mobile application. 
 * Size Points: 4
-* UAT: Given that I am a user when I do not need an item anymore, then I can remove it from my list/cart.
+* User Acceptance Test: Given that I am a user when I do not need an item anymore, then I can remove it from my list/cart.
 
 3. Tracking the total amount of selected items (Mobile App)
 * User Story: As a user, I will be able to see the total amount so far for all the items I have selected and added to the cart so I am aware of my expenditure.
