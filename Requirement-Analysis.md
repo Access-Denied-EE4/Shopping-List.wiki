@@ -34,17 +34,20 @@ Our shopping list system will firstly allow you to log in and out of your accoun
 * Size Points: 4
 * UAT: Given that I am a user when I do not need an item anymore, then I can remove it from my list/cart.
 
-3. Keeping track of frequently bought items (Web App)
-*User Story: As a user, the items which I buy frequently will be added automatically to the cart in order to make it easier for me.
-*Size Points: 4
-*User Acceptance Test: Given that I am a user, when I create a new list then the items I buy frequently will be automatically added.
+3. Tracking the total amount of selected items (Mobile App)
+* User Story: As a user, I will be able to see the total amount so far for all the items I have selected and added to the cart so I am aware of my expenditure.
+* Size Points:4
+* User Acceptance Test: Given that I am a user, when I add items to the cart, then I can see the total amount of my items selected.
 
-4. Add multiple of the same items 
-*User Story: As a user, I will be able to add more than 1 of the same item to the cart in order to develop my shopping list.
-*Size Points: 4
-*User Acceptance Test: Given that I am a user when I add more than 1 of the same item to the cart, then the quantity of that item will increase.
+
+4. Expired Items (Web App) 
+* User Story: As a user, items that have already expired on my home list will automatically be deleted from my home list and added to my cart in order for me to know to purchase them.
+* Size Points:4
+* User Acceptance Test: Given that I am a user when items have expired on my home list, then they will be automatically deleted from my home list and added to the cart to purchase.
+
   
-5. Tracking the total amount of selected items
-*User Story: As a user, I will be able to see the total amount so far for all the items I have selected and added to the cart so I am aware of my expenditure.
-*Size Points:4
-*User Acceptance Test: Given that I am a user, when I add items to the cart, then I can see the total amount of my items selected.
+5. Adding items from the cart to the home list (Web App)
+* User Story: As a user, I will be able to add items from my cart to my home list in order to keep track of what I currently have at home and when it expires.
+* Size Points: 4
+* User Acceptance Test: Given that I am a user when I add items to the cart I can also add to the home list then I will know what I have at home currently and when they expire.
+
