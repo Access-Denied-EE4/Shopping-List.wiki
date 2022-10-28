@@ -8,16 +8,13 @@ Below is a state diagram show casing our full app.
 
 
 
-Below is a few state diagra
+Below is a few state diagrams show casing the different states of our app.
 ![state drawio (4)](https://user-images.githubusercontent.com/101118594/198622002-e27eb528-9d58-45c8-9870-22e43aaf7db4.png)
-ms show casing the different states of our app.
-
 
 
 # Process View
-The activity dia
+The activity diagram shows the different states the application and client is in when it performs certain actions.
 ![activity diagram drawio (3)](https://user-images.githubusercontent.com/101118594/198622081-c82cb6ef-87ee-4a70-aa6c-ad9009f1ce9c.png)
-gram shows the different states the application and client is in when it performs certain actions.
 
 
 # Physical View
